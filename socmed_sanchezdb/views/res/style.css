@@ -1,0 +1,174 @@
+body{
+    background-color: #FAFAD2;
+    font-family: "Calibri";
+}
+.registration-form{
+    background-color: #F0E68C;
+    padding: 1em;
+    width: 30%;
+    margin: 2em auto;
+    border-radius: 5px;
+    box-shadow: 2px 2px 2px 0px #DAA520;
+}
+input{
+    display: block;
+    width: 90%;
+    margin: .5em auto;
+    padding: .5em;
+    margin-top: .1em;
+    border-radius: 5px;
+    border: none;
+    border: solid 1px #ffcccc;
+}
+label{
+    font-size: .8em;
+}
+input[type='submit']{
+    background-color:#FFD700 ;
+    color: #330000
+}
+input [type='submit']:hover{
+    background-color:#DAA520;
+    color: #330000
+}
+.navbar{
+    background-color: #ff66cc;
+    box-shadow: 2px 2px 2px 0px #DAA520;
+    text-align: center;
+}
+.right-nav{
+    text-align: right;
+    display: inline-block;
+    width: 25%;
+    margin: 0px;
+}
+.right-nav li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;
+}
+.right-nav li:hover{
+    background-color: #DAA520;
+}
+.navbar{
+    background-color: #F5FFFA;
+    box-shadow: 2px 2px 2px 0px #DAA520;
+    text-align: center;
+}
+.left-nav{
+    text-align: left;
+    display: inline-block;
+    width: 65%;
+    margin: 0px;
+}
+.left-nav li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;
+}
+.left-nav li:hover{
+    background-color: #DAA520;
+}
+.left-nav li:active{
+    background-color: #DAA520;
+}
+.logo{
+    background-image: url('Jojo.jpg');
+    background-size:75%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 1em;
+}
+a{
+    text-decoration: none;
+    color: #000000;
+}
+.title{
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: center;
+    color: #000000;
+}
+.alert{
+    font-size: 1em;
+    font-weight: bold;
+    text-align: center;
+    color:#00ff99;
+}
+.container{
+    width: 90%;
+    overflow: hidden;
+    position: relative;
+    margin: auto;
+    margin-top: 15px;
+    background-color: #FFA500 ;
+    min-height: 40vh;
+    border:outset;
+    border-color: #000000;
+}
+.banner{
+    min-height: 50vh;
+    position: relative;
+    background-image:url('Gio.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.profile-pic{
+    background-color:#DAA520;
+    width: 20vh;
+    height:20vh;
+    border-radius: 100px;
+    position: absolute;
+    top: 35vh;
+    left: 10vh;
+    background-image: url('Perfection.jpg');
+    background-size: cover;
+    border: solid;
+    border-color: #000000;
+    
+}
+#name{
+    padding: 0px;
+    margin: 0px;
+    position: relative;
+    top: 45vh;
+    left: 33vh;
+    font-size: 2em;
+    color: #000000;
+    font-weight: bold;
+}
+.post-container{
+    width: 100%;
+    margin: auto;
+    margin-top: 10vh;
+    box-sizing: border-box;
+}
+#post{
+    width: 100%;
+    margin: auto;
+    box-sizing: border-box;
+}
+#post-area{
+    width: 95%;
+    height: 3em;
+    resize: none;
+    margin: auto 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.account-post {
+   border: .1em solid;
+   border-color: #ffff;
+   margin: .5em;
+   padding: 1em;
+}
+.account-name {
+    font-weight: bold;
+    color: #000000;
+}
+    
